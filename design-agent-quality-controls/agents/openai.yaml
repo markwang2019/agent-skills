@@ -1,0 +1,13 @@
+interface:
+  display_name: 设计 Agent 质量管控
+  short_description: "识别 Agent 质量风险、设计管控，并从失败案例更新知识库"
+  default_prompt: "Use $design-agent-quality-controls to analyze my Agent's quality risks or learn from a case where designed controls failed."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

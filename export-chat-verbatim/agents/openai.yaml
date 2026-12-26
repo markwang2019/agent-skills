@@ -1,0 +1,7 @@
+interface:
+  display_name: "对话全文原样导出 Word"
+  short_description: "将完整对话及原图、前端渲染图原样导出 Word，支持增量追加与逐字核对"
+  default_prompt: "使用 $export-chat-verbatim，将指定对话的全部提问、回复及前端渲染图片原样导出 Word，核对文字和图片，并支持在旧版中追加增量。"
+policy:
+  allow_implicit_invocation: true
+
