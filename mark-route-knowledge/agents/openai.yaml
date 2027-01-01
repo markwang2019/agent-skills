@@ -1,0 +1,14 @@
+interface:
+  display_name: Mark 知识筛选与学习分配
+  short_description: 按知识价值取向与层级分配给 Mark 和 AI，并检查 AI 承接与改进效果
+  default_prompt: 请使用 $mark-route-knowledge 筛选这些资料，按我的价值取向输出 Mark 学习内容，并对 AI 部分完成
+    K5 检查。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
