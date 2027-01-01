@@ -13,7 +13,7 @@
 | `design-agent-quality-controls` | Agent 质量风险识别与管控单元设计 | [`design-agent-quality-controls/SKILL.md`](design-agent-quality-controls/SKILL.md) |
 | `draw-agent-chain` | Agent 技术可行性链路图 | [`draw-agent-chain/draw-agent-chain.md`](draw-agent-chain/draw-agent-chain.md) |
 | `task-acceptance` | SH_任务交付skill（任务评估与任务目标设定） | [`task-acceptance/任务接受执行Skill.md`](task-acceptance/任务接受执行Skill.md) |
-| `mark-route-knowledge` | Mark 知识筛选与学习分配 | [`mark-route-knowledge/Mark_知识筛选与学习分配_SKILL.md`](mark-route-knowledge/Mark_知识筛选与学习分配_SKILL.md) |
+| `mark-route-knowledge` | 将知识分配给 Mark 或 AI，按 D0–D4 讲解人类学习内容，并检查 AI 的承接能力与改进效果 | [`mark-route-knowledge/Mark_知识筛选与学习分配_SKILL.md`](mark-route-knowledge/Mark_知识筛选与学习分配_SKILL.md) |
 
 ## 各技能说明
 
@@ -84,13 +84,13 @@
 
 D0–D4 仅用于解释和执行本次深度输入，不是领域默认值。知识层级与学习深度相互独立：
 
-| 深度 | 人类学习要求 |
-| --- | --- |
-| D0 无须掌握 | 交给 AI；向 Mark 报告处理摘要 |
-| D1 知晓 | 知道它是什么、存在及大致用途 |
-| D2 理解与识别 | 理解基本意思；遇到类似现象能识别问题类别、判断大致方向 |
-| D3 深度理解与判断 | 解释关键因子、作用机制和成立条件，判断不同方案 |
-| D4 吃透与构建 | 面对陌生案例独立分析、构建解释或方案，发现并修正框架不足 |
+| 深度 | Mark 期望达到的程度 | AI 如何呈现该项内容 |
+| --- | --- | --- |
+| D0 无须掌握 | 本次交给 AI 处理，Mark 只需知道处理结果 | 在执行摘要交代去向或状态，省去该项学习正文。 |
+| D1 知晓 | 知道这是什么、有什么用途 | 简要解释概念和典型用途。 |
+| D2 理解与识别 | 理解基本意思；遇到类似现象，能识别问题类型并判断大致方向 | 用具体案例说明看到什么现象、可以先检查哪里，以及何时要考虑其他解释。 |
+| D3 深度理解与判断 | 能解释关键因子如何起作用、结论在哪些条件下成立，并据此比较方案 | 讲清关系和条件，用对照案例展示依据如何改变判断或选择。 |
+| D4 吃透与构建 | 面对陌生案例，能独立构建、应用并检验解释或方案，发现并修正框架不足 | 展示框架的形成和迁移，用新案例或反例说明怎样检验、何时修正及如何修正。 |
 
 把“讲详细一点”理解为增加通俗解释、来源案例、适用情境和边界。除非 Mark 明确要求，不因此提高深度。D2 可以展开较长篇幅，但无须人掌握具体操作、完整机制推导、架构设计或独立评测设计。
 
@@ -137,6 +137,8 @@ D0–D4 仅用于解释和执行本次深度输入，不是领域默认值。知
 - **目标 Agent 不可用时的留存处理**：只有文章，没有目标配置或访问条件时，交付 K5 初判及可复制任务，标待实施，实际改造和已验证改善均为零。
 
 入口文件：[`mark-route-knowledge/Mark_知识筛选与学习分配_SKILL.md`](mark-route-knowledge/Mark_知识筛选与学习分配_SKILL.md)
+
+同目录还包含 ChatGPT/Codex 界面配置 [`mark-route-knowledge/agents/openai.yaml`](mark-route-knowledge/agents/openai.yaml) 和图标 [`mark-route-knowledge/assets/icon.svg`](mark-route-knowledge/assets/icon.svg)。
 
 ## 相关独立仓库
 
